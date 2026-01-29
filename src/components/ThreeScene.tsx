@@ -78,7 +78,7 @@ function TexturedGLB({ texture }: TexturedObjectProps) {
 }
 
 // Preload the model
-useGLTF.preload("/3-page-turn.glb");
+useGLTF.preload("/geopage-abc-baked.glb");
 
 interface ThreeSceneProps {
   texture: THREE.Texture | null;
